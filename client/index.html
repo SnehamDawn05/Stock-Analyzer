@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Stock Analyzer</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="container">
+        <h1>Stock Analyzer</h1>
+        
+        <!-- Input Section -->
+        <div class="input-section">
+            <div class="input-group">
+                <input 
+                    type="text" 
+                    id="tickerInput" 
+                    placeholder="Enter stock name" 
+                    maxlength="10"
+                >
+                <button id="addBtn" class="btn btn-add">Add</button>
+            </div>
+        </div>
+
+        <!-- Ticker List Section -->
+        <div class="list-section">
+            <h2>Selected Tickers</h2>
+            <div id="tickerList" class="ticker-list">
+                <p class="empty-message">No tickers added yet</p>
+            </div>
+        </div>
+
+        <!-- GET REPORT Button -->
+        <div class="button-section">
+            <button id="reportBtn" class="btn btn-report" disabled>GET REPORT</button>
+        </div>
+
+        <!-- Loading Animation -->
+        <div id="loadingOverlay" class="loading-overlay hidden">
+            <div class="loading-container">
+                <div class="loading-wheel"></div>
+                <p class="loading-message">Please wait... Your report is being created...</p>
+            </div>
+        </div>
+    </div>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <p>&copy; <span id="year"></span> Stock Analyzer. All rights reserved.</p>
+    </footer>
+
+    <script type="module" src="index.js"></script>
+    <script type="module" src="../server/server.js"></script>
+</body>
+</html>
